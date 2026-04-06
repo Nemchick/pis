@@ -1,0 +1,278 @@
+body {
+  margin: 0;
+  background: #1abc9c;
+  font-family: Tahoma, Arial, sans-serif;
+  color: #fff;
+  font-size: 16px;
+}
+
+.header img {
+  display: block;
+  width: 80px;
+  margin: 24px auto 0;
+}
+
+.archive {
+  width: 960px;
+  margin: 0 auto;
+  padding: 28px 0 36px;
+}
+
+.return-link {
+  float: right;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.one-post {
+  clear: both;
+  margin-top: 46px;
+}
+
+.post-title {
+  margin: 0 0 14px;
+  font-size: 26px;
+  line-height: 1.08;
+  font-weight: 700;
+}
+
+.post-title a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.article-info {
+  overflow: hidden;
+  margin-bottom: 18px;
+}
+
+.article-author {
+  float: left;
+  width: 50%;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.article-created-date {
+  text-align: right;
+  font-size: 16px;
+  font-style: italic;
+}
+
+.article-text {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.35;
+}
+/* create_post */
+.form-section {
+  clear: both;
+  margin-top: 56px;
+  background: rgba(0, 0, 0, 0.12);
+  border-radius: 10px;
+  padding: 26px 28px 30px;
+}
+
+.form-section h2 {
+  margin: 0 0 20px;
+  font-size: 30px;
+  line-height: 1.15;
+  color: #fff;
+}
+
+.form-section form {
+  display: block;
+}
+
+.form-section input[type="text"],
+.form-section textarea {
+  box-sizing: border-box;
+  width: 100%;
+  border: 2px solid rgba(255, 255, 255, 0.45);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+  font-family: Tahoma, Arial, sans-serif;
+  font-size: 18px;
+  padding: 12px 14px;
+  margin-bottom: 16px;
+  outline: none;
+}
+
+.form-section textarea {
+  min-height: 220px;
+  resize: vertical;
+  line-height: 1.4;
+}
+
+.form-section input[type="text"]::placeholder,
+.form-section textarea::placeholder {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.form-section input[type="text"]:focus,
+.form-section textarea:focus {
+  border-color: #fff;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.form-section input[type="submit"] {
+  border: 0;
+  border-radius: 8px;
+  background: #148f77;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  padding: 12px 22px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.form-section input[type="submit"]:hover {
+  background: #117a65;
+}
+
+.field-errors {
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: rgba(231, 76, 60, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  color: #fff;
+  font-size: 15px;
+}
+/* login + register */
+.form-section {
+  clear: both;
+  margin-top: 56px;
+  background: rgba(0, 0, 0, 0.12);
+  border-radius: 10px;
+  padding: 26px 28px 30px;
+}
+
+.form-section h2 {
+  margin: 0 0 20px;
+  font-size: 30px;
+  line-height: 1.2;
+  color: #fff;
+}
+
+.form-section form {
+  display: block;
+}
+
+.form-section input[type="text"],
+.form-section input[type="email"],
+.form-section input[type="password"] {
+  box-sizing: border-box;
+  width: 100%;
+  margin-bottom: 14px;
+  padding: 12px 14px;
+  border: 2px solid rgba(255, 255, 255, 0.45);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+  font-family: Tahoma, Arial, sans-serif;
+  font-size: 18px;
+  outline: none;
+}
+
+.form-section input::placeholder {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.form-section input:focus {
+  border-color: #fff;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.form-section input[type="submit"] {
+  width: auto;
+  margin-top: 4px;
+  margin-bottom: 0;
+  padding: 12px 22px;
+  border: 0;
+  border-radius: 8px;
+  background: #148f77;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.form-section input[type="submit"]:hover {
+  background: #117a65;
+}
+
+.field-errors {
+  margin-top: 14px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: rgba(231, 76, 60, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  color: #fff;
+  font-size: 15px;
+  line-height: 1.35;
+}
+
+.login-hint {
+  margin-top: 16px;
+  margin-bottom: 0;
+  font-size: 16px;
+  color: #fff;
+}
+
+.login-hint a {
+  color: #fff;
+  font-weight: 700;
+  text-decoration: underline;
+}
+.header {
+  width: 960px;
+  margin: 24px auto 0;
+  position: relative;
+}
+
+.header img {
+  display: block;
+  width: 80px;
+  margin: 0 auto;
+}
+
+.nav-actions {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.nav-link {
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+}
+.nav-actions {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+}
+.one-post.folded .article-info {
+  display: none;
+}
+
+.one-post.folded .article-text {
+  display: none;
+}
